@@ -1,0 +1,65 @@
+{
+  "global": {
+    "files": "/src/**/*.*"
+  },
+  // cl_abap_unit_assert and the other SAP objects come from here.
+  "dependencies": [
+    {
+      "url": "https://github.com/open-abap/open-abap-core",
+      "folder": "/deps",
+      "files": "/src/**/*.*"
+    }
+  ],
+  "syntax": {
+    // The oldest release the code is written for.
+    "version": "v702",
+    "errorNamespace": "^(Z|Y|LCL_|LTCL_|TY_)"
+  },
+  "rules": {
+    "parser_error": true,
+    "check_syntax": true,
+    "unknown_types": true,
+    "check_abstract": true,
+    "implement_methods": true,
+    "method_implemented_twice": true,
+    "superclass_final": true,
+    "begin_end_names": true,
+    "unused_variables": true,
+    "unused_types": true,
+    "unused_methods": true,
+    "unreachable_code": true,
+    "identical_conditions": true,
+    "identical_contents": true,
+    "parser_missing_space": true,
+    "sy_modification": true,
+    "max_one_statement": true,
+    "max_one_method_parameter_per_line": true,
+    "empty_statement": true,
+    "empty_structure": true,
+    "obsolete_statement": true,
+    "functional_writing": true,
+    "local_testclass_consistency": true,
+    "unit_test_name_length": true,
+    "main_file_contents": true,
+    "xml_consistency": true,
+    "object_naming": {
+      "clas": "^ZC(L|X)_TURKIYE_",
+      "patternKind": "required"
+    },
+    "line_length": {
+      "length": 120
+    },
+    "indentation": true,
+    "keyword_case": {
+      "style": "upper",
+      "ignoreExceptions": true,
+      "ignoreLowerClassImplmentationStatement": true
+    },
+    "whitespace_end": true,
+    "double_space": true,
+    "sequential_blank": {
+      "lines": 3
+    },
+    "contains_tab": true
+  }
+}
