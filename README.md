@@ -1,5 +1,7 @@
 # abap-turkiye
 
+[![test](https://github.com/ozgursarioglan/abap-turkiye/actions/workflows/test.yml/badge.svg)](https://github.com/ozgursarioglan/abap-turkiye/actions/workflows/test.yml)
+
 Türkiye'deki SAP projelerinde her seferinde yeniden yazılan küçük parçalar, tek pakette ve testleriyle: T.C. kimlik numarası, vergi kimlik numarası ve IBAN denetimi, tutarın yazıyla yazılması, Türkçe büyük ve küçük harf çevirisi.
 
 *ABAP classes for Turkish identity numbers, tax numbers, IBANs, amounts in words and Turkish letter case.*
